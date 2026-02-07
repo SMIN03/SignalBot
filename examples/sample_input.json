@@ -1,0 +1,30 @@
+{
+  "portfolio_name": "نمونه چندوجهی",
+  "generated_at": "2024-05-15",
+  "assets": [
+    {
+      "symbol": "BTC",
+      "asset_type": "crypto",
+      "horizon": "کوتاه مدت",
+      "prices": [68000, 69500, 70250, 69000, 71000]
+    },
+    {
+      "symbol": "XAUUSD",
+      "asset_type": "gold",
+      "horizon": "میان مدت",
+      "prices": [2310, 2325, 2302, 2332, 2348]
+    },
+    {
+      "symbol": "SPX",
+      "asset_type": "equity",
+      "horizon": "میان مدت",
+      "prices": [5230, 5244, 5235, 5252, 5268]
+    },
+    {
+      "symbol": "WTI",
+      "asset_type": "oil",
+      "horizon": "کوتاه مدت",
+      "prices": [78.4, 79.1, 77.6, 78.9, 80.2]
+    }
+  ]
+}

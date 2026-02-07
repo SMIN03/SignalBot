@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "name": "toobit",
+      "base_url": "https://api.toobit.com",
+      "endpoint": "/api/v1/market/klines",
+      "symbol": "BTCUSDT",
+      "intervals": ["15m", "1h", "4h", "1d"],
+      "limit": 200,
+      "api_key_env": "TOOBIT_API_KEY",
+      "api_secret_env": "TOOBIT_API_SECRET",
+      "api_key_header": "X-API-KEY",
+      "json_path": "data",
+      "close_index": 4
+    }
+  ]
+}

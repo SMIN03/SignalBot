@@ -1,0 +1,13 @@
+{
+  "base_url": "file:///workspace/SignalBot/examples/metals_mock.json",
+  "access_key_env": "METALS_API_KEY",
+  "symbols": ["XAU", "XAG"],
+  "base": "USD",
+  "json_path": "rates",
+  "history": {
+    "base_url": "file:///workspace/SignalBot/examples/metals_timeseries_mock.json",
+    "json_path": "rates",
+    "start_date": "2024-01-01",
+    "end_date": "2024-01-05"
+  }
+}
