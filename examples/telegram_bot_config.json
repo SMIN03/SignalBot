@@ -1,0 +1,48 @@
+{
+  "token_env": "TELEGRAM_BOT_TOKEN",
+  "allowed_chat_ids": [],
+  "default_public": {
+    "interval": "1h",
+    "limit": 200,
+    "horizon": "کوتاه مدت"
+  },
+  "backtest": {
+    "window": 5,
+    "forward_steps": 3
+  },
+  "static_fields": {
+    "volume_percent": "4",
+    "club_tag": "#BRONZE_CLUB",
+    "signal_tag": "#SIGNAL0001"
+  },
+  "post_to_channel": false,
+  "channel_chat_id": null,
+  "message_template": "Algo smart futures bot\nSymbol: #{symbol}\n\nLeverage: {leverage}\n{direction}\n\nEntry: {entry_price}\nEntry2: {entry2}\nTP1: {tp1}\nTP2: {tp2}\nTP3: {tp3}\nTP4: {tp4}\n\nSL: {stop_loss}\n\n{club_tag}\n{signal_tag}\n#VOLUME {volume_percent}% wallet per entry\n#RISK {risk_percent}%\nReason: {signal_reason}",
+  "sources": {
+    "gold": {
+      "type": "metals",
+      "symbol": "XAU",
+      "source_file": "examples/metals_source.json",
+      "horizon": "بلند مدت"
+    },
+    "silver": {
+      "type": "metals",
+      "symbol": "XAG",
+      "source_file": "examples/metals_source.json",
+      "horizon": "بلند مدت"
+    },
+    "oil": {
+      "type": "snapshot",
+      "symbol": "WTI",
+      "snapshot": "examples/sample_input.json",
+      "horizon": "کوتاه مدت"
+    },
+    "btc": {
+      "type": "public",
+      "symbol": "BTCUSDT",
+      "interval": "1h",
+      "limit": 200,
+      "horizon": "کوتاه مدت"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {
+      "name": "mock-news",
+      "endpoint": "file:///workspace/SignalBot/examples/news_mock.json",
+      "json_path": "items",
+      "title_path": "title"
+    }
+  ]
+}
